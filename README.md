@@ -158,11 +158,13 @@ Exploring AI, machine learning, LLMs, intelligent agents and experimental projec
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pravir-005&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pravir-005&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area_color=38bdae&area=true&hide_border=true" width="100%" />
 </p>
+
 
 ---
 
