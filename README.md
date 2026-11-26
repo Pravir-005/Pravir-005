@@ -168,6 +168,15 @@ Exploring AI, machine learning, LLMs, intelligent agents and experimental projec
 
 ---
 
+
+## 🐍 Contribution Snake
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Pravir-005/Pravir-005/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+</p>
+
+---
+
 <!-- ======================= PROFILE COUNTER ======================= -->
 
 <p align="center">
