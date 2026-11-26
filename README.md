@@ -155,13 +155,6 @@ Exploring AI, machine learning, LLMs, intelligent agents and experimental projec
 <img src="https://streak-stats.demolab.com?user=Pravir-005&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Pravir-005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" />
-</p>
 
 ---
 
