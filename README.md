@@ -152,7 +152,7 @@ Exploring AI, machine learning, LLMs, intelligent agents and experimental projec
 ## 🔥 Contribution Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Pravir-005&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=Pravir-005&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
 </p>
 
 
