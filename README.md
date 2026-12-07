@@ -140,15 +140,6 @@ Exploring AI, machine learning, LLMs, intelligent agents and experimental projec
 
 <!-- ======================= GITHUB ANALYTICS ======================= -->
 
-## 📊 GitHub Analytics
-
-<p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Pravir-005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pravir-005&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🔥 Contribution Streak
 
 <p align="center">
