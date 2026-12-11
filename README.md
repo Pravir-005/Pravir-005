@@ -98,7 +98,7 @@ Building and experimenting with a language model from scratch using deep learnin
 
 <td width="50%">
 
-### 🍩 MyDonut
+### 🍩 mydonut
 
 An interactive customizable ASCII donut with animations, colors, themes and controls.
 
@@ -112,11 +112,11 @@ An interactive customizable ASCII donut with animations, colors, themes and cont
 <tr>
 <td width="50%">
 
-### 💻 CodeMorph
+### 💻 codemorph
 
 A developer-focused tool for code conversion, explanations, debugging and algorithm visualization.
 
-<a href="https://github.com/Pravir-005">
+<a href="https://github.com/Pravir-005/codemorph/">
 <img src="https://img.shields.io/badge/Explore_GitHub-181717?style=for-the-badge&logo=github" />
 </a>
 
