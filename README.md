@@ -18,7 +18,7 @@
 ## 👨‍💻 About Me
 
 - 🧠 Exploring **Artificial Intelligence, Machine Learning & Generative AI**
-- 🔭 Currently working on **[MyMiniLLM](https://github.com/Pravir-005/MyMiniLLM)**
+- 🔭 Currently working on **[MyMiniLLM](https://github.com/Pravir-005/codemorph)**
 - 🌱 Learning **Generative AI, AI Security & Intelligent Agent Systems**
 - ⚙️ Interested in **Agentic AI, Deep Learning, NLP & Data Science**
 - 🐧 Linux enthusiast and open-source developer
