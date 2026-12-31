@@ -24,7 +24,7 @@
 - 🐧 Linux enthusiast and open-source developer
 - 💡 I enjoy building things, experimenting with models and learning by implementing
 - 📫 Reach me at: **ppravir092@gmail.com**
-- ⚡ Fun fact: **I think I am boring.**
+- ⚡ Fun fact: **I think I'm boring.**
 
 ---
 
